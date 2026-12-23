@@ -1,7 +1,35 @@
 {
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "jafizapp\\.com\\.br" }],
+      "missing": [{ "type": "query", "key": "pagamento" }],
+      "destination": "https://www.jafizapp.com.br/",
+      "permanent": false
+    },
+    {
+      "source": "/termos",
+      "has": [{ "type": "host", "value": "jafizapp\\.com\\.br" }],
+      "missing": [{ "type": "query", "key": "pagamento" }],
+      "destination": "https://www.jafizapp.com.br/termos",
+      "permanent": false
+    },
+    {
+      "source": "/privacidade",
+      "has": [{ "type": "host", "value": "jafizapp\\.com\\.br" }],
+      "missing": [{ "type": "query", "key": "pagamento" }],
+      "destination": "https://www.jafizapp.com.br/privacidade",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     { "source": "/suporte", "destination": "/suporte/index.html" },
-    { "source": "/((?!assets/|ota/).*)", "destination": "/index.html" }
+    { "source": "/termos", "destination": "/termos/index.html" },
+    { "source": "/privacidade", "destination": "/privacidade/index.html" },
+    { "source": "/excluir-conta", "destination": "/app.html" },
+    { "source": "/excluir-conta/", "destination": "/app.html" },
+    { "source": "/baixar/:sistema(ios|android)", "destination": "/app.html" },
+    { "source": "/baixar/:sistema(ios|android)/", "destination": "/app.html" }
   ],
   "headers": [
     {
