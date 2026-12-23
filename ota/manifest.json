@@ -1,8 +1,8 @@
 {
-  "commit": "18d9c521bce82dbcfe4b694e30e797541349de16",
-  "epoch": 1797997306,
-  "url": "https://www.jafizapp.com.br/ota/web-18d9c521bce8.zip",
-  "sha256": "b9d79c7acf76d5ffb82ad15b5f8c6c940f2ba0826ec4896f0189fb9770e4de46",
-  "tamanho": 439324,
+  "commit": "37ebb6ec2a6bbbc18ca39ed49e1b5b906f467632",
+  "epoch": 1798026805,
+  "url": "https://www.jafizapp.com.br/ota/web-37ebb6ec2a6b.zip",
+  "sha256": "7de05433695963a5c413fb765eae3e491096f860bd3216c6d042dc6090d69e32",
+  "tamanho": 439370,
   "min_build_ios": 19
 }
